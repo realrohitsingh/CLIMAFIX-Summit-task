@@ -11,6 +11,7 @@ A modern, responsive homepage redesign for CLIMAFIX Summit, India's premier clim
 - **Interactive Elements**: Smooth hover effects and transitions
 - **SEO Optimized**: Proper meta tags and semantic HTML structure
 - **Performance Optimized**: Fast loading with Vite build system
+- **Live Deployment**: Successfully deployed on Vercel with automatic CI/CD
 
 ## 🎯 Key Sections
 
@@ -103,16 +104,26 @@ dist/                        # Production build (generated)
 
 ## 🌐 Deployment
 
-The project is ready for deployment on any static hosting service:
+✅ **Successfully Deployed on Vercel!**
 
-- **Vercel**: Connect your GitHub repository and deploy automatically
+The project is deployed and live on Vercel with automatic deployments from GitHub. The website is optimized for production with:
+
+- **Vercel**: ✅ Live deployment with automatic builds from GitHub
+- **Performance**: Optimized bundle size (214.99 kB JS, 17.76 kB CSS)
+- **CDN**: Global content delivery for fast loading worldwide
+- **HTTPS**: Secure connection with SSL certificate
+
+**Other hosting options:**
+
 - **Netlify**: Drag and drop the `dist/` folder or connect via Git
 - **GitHub Pages**: Use GitHub Actions to build and deploy
 - **Any Static Host**: Upload the contents of the `dist/` folder
 
 ### Live Demo
 
-The application is currently running at: `http://localhost:5174/`
+🌐 **Live Website**: [https://climafix-summit-task.vercel.app/](https://climafix-summit-task.vercel.app/)
+
+The application is deployed on Vercel and accessible at the above URL.
 
 ## 📱 Responsive Design
 
