@@ -1,4 +1,4 @@
-import './HeroSection.css'
+import '../styles/HeroSection.css'
 
 const HeroSection = () => {
     return (

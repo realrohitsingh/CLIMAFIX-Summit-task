@@ -1,4 +1,4 @@
-import './PastSummits.css'
+import '../styles/PastSummits.css'
 
 const PastSummits = () => {
     const pastSummitImages = [

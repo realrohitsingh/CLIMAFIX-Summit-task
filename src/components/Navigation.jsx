@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import './Navigation.css'
+import '../styles/Navigation.css'
 
 const Navigation = () => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)

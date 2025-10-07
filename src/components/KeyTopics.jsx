@@ -1,4 +1,4 @@
-import './KeyTopics.css'
+import '../styles/KeyTopics.css'
 
 const KeyTopics = () => {
     const topics = [

@@ -1,134 +1,102 @@
-/* Summit Highlights Styles */
-
-.highlights {
-    background: var(--bg-secondary);
-    padding: var(--spacing-xxl) 0;
-    width: 100%;
-}
-
-.container {
-    max-width: var(--container-max-width);
-    margin: 0 auto;
-    padding: 0 var(--spacing-lg);
-}
-
-.section-title {
-    text-align: center;
-    font-size: var(--font-size-4xl);
-    font-weight: 700;
-    color: var(--primary-green);
-    margin-bottom: var(--spacing-xl);
+.summit-highlights {
+    background-color: var(--light-gray);
 }
 
 .highlights-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: var(--spacing-xl);
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
 }
 
 .highlight-card {
-    background: var(--white);
-    padding: var(--spacing-xl);
-    border-radius: var(--radius-2xl);
+    background-color: var(--white);
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px var(--shadow-light);
     text-align: center;
-    box-shadow: var(--shadow-light);
-    transition: var(--transition-normal);
-    border: 1px solid rgba(46, 139, 87, 0.1);
-    position: relative;
-    overflow: hidden;
-}
-
-.highlight-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, var(--primary-green), var(--secondary-green));
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-light);
 }
 
 .highlight-card:hover {
     transform: translateY(-8px);
-    box-shadow: var(--shadow-medium);
-    border-color: var(--primary-green);
+    box-shadow: 0 8px 30px var(--shadow-medium);
 }
 
-.card-icon {
-    font-size: 3.5rem;
-    margin-bottom: var(--spacing-lg);
-    display: block;
-    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.1));
-}
-
-.highlight-card h3 {
-    font-size: var(--font-size-2xl);
-    font-weight: 700;
-    margin-bottom: var(--spacing-md);
+.highlight-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: var(--primary-green);
-    line-height: 1.3;
 }
 
-.highlight-card p {
+.highlight-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--dark-gray);
+    margin-bottom: 1rem;
+}
+
+.highlight-description {
     color: var(--text-light);
-    line-height: 1.7;
-    font-size: var(--font-size-base);
+    line-height: 1.6;
+    font-size: 1rem;
 }
 
 /* Responsive Design */
-@media (max-width: 1024px) {
-    .highlights {
-        padding: var(--spacing-xl) 0;
-    }
-
+@media (max-width: 1200px) {
     .highlights-grid {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: var(--spacing-lg);
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
     }
 }
 
 @media (max-width: 768px) {
-    .highlights {
-        padding: var(--spacing-xl) 0;
-    }
-
-    .section-title {
-        font-size: var(--font-size-3xl);
-    }
-
     .highlights-grid {
         grid-template-columns: 1fr;
-        gap: var(--spacing-lg);
+        gap: 1.5rem;
+        margin-top: 2rem;
     }
 
     .highlight-card {
-        padding: var(--spacing-lg);
+        padding: 2rem 1.5rem;
+    }
+
+    .highlight-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .highlight-title {
+        font-size: 1.3rem;
+    }
+
+    .highlight-description {
+        font-size: 0.95rem;
     }
 }
 
 @media (max-width: 480px) {
-    .highlights {
-        padding: var(--spacing-lg) 0;
-    }
-
-    .container {
-        padding: 0 var(--spacing-sm);
-    }
-
-    .section-title {
-        font-size: var(--font-size-2xl);
+    .highlights-grid {
+        gap: 1rem;
     }
 
     .highlight-card {
-        padding: var(--spacing-md);
+        padding: 1.5rem 1rem;
     }
 
-    .card-icon {
-        font-size: 3rem;
-        margin-bottom: var(--spacing-md);
+    .highlight-icon {
+        font-size: 2rem;
     }
 
-    .highlight-card h3 {
-        font-size: var(--font-size-xl);
+    .highlight-title {
+        font-size: 1.2rem;
+    }
+
+    .highlight-description {
+        font-size: 0.9rem;
     }
 }

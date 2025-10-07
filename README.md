@@ -22,6 +22,10 @@ A modern, responsive homepage redesign for CLIMAFIX Summit, India's premier clim
 6. **Call-to-Action**: Prominent registration section
 7. **Footer**: Comprehensive footer with links and contact information
 
+### My Approach
+
+My goal was to build a clean and modern homepage that makes the CLIMAFIX Summit the main focus. I used a green color theme to match the topic of sustainability and designed it as a single page to make it easy for users to scroll through the information. I also added some small animations and a sticky navigation bar to make the website feel better to use.
+
 ## 🛠️ Technologies Used
 
 - **React 19.1.1**: Latest React with modern features
@@ -177,4 +181,4 @@ For questions about the CLIMAFIX Summit:
 **Built for EAI Full Stack Development Internship Assignment**
 
 _This project demonstrates modern React development practices, component-based architecture, responsive design, and clean code organization._
-"# CLIMAFIX-Summit-task" 
+"# CLIMAFIX-Summit-task"
