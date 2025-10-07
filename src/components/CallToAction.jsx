@@ -15,7 +15,7 @@ const CallToAction = () => {
                         <a href="#register" className="btn btn-primary cta-primary-btn">
                             Secure Your Spot - Early Bird ₹15,999
                         </a>
-                        <a href="#sponsor" className="btn btn-secondary cta-secondary-btn">
+                        <a href="#sponsor" className="btn btn-primary cta-primary-btn">
                             Become a Sponsor
                         </a>
                     </div>
