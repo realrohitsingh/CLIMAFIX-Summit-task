@@ -1,0 +1,157 @@
+/* Past Summits Styles */
+
+.past-summits {
+    background: var(--bg-primary);
+    padding: var(--spacing-xxl) 0;
+    width: 100%;
+}
+
+.container {
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: var(--font-size-4xl);
+    font-weight: 700;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-xl);
+}
+
+.summit-timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: var(--spacing-xl);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.summit-card {
+    background: var(--bg-secondary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-2xl);
+    border-left: 6px solid var(--primary-green);
+    box-shadow: var(--shadow-light);
+    transition: var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.summit-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, rgba(46, 139, 87, 0.1), rgba(34, 139, 34, 0.05));
+    border-radius: 50%;
+    transform: translate(30px, -30px);
+}
+
+.summit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+    border-left-color: var(--secondary-green);
+}
+
+.summit-card h3 {
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-md);
+    position: relative;
+    z-index: 1;
+}
+
+.summit-card p {
+    color: var(--text-light);
+    margin-bottom: var(--spacing-lg);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+}
+
+.learn-more {
+    color: var(--primary-green);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: var(--font-size-base);
+    transition: var(--transition-normal);
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.learn-more::after {
+    content: '→';
+    transition: var(--transition-normal);
+}
+
+.learn-more:hover {
+    color: var(--secondary-green);
+    transform: translateX(5px);
+}
+
+.learn-more:hover::after {
+    transform: translateX(3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .past-summits {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .summit-timeline {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: var(--spacing-lg);
+    }
+}
+
+@media (max-width: 768px) {
+    .past-summits {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .section-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .summit-timeline {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .summit-card {
+        padding: var(--spacing-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .past-summits {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .summit-card {
+        padding: var(--spacing-md);
+        border-left-width: 4px;
+    }
+
+    .summit-card h3 {
+        font-size: var(--font-size-2xl);
+    }
+}
